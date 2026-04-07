@@ -1,0 +1,112 @@
+body {
+    font-family: "Poppins", sans-serif !important;
+    background: #f6f7fb;
+}
+
+
+/* CONTAINER */
+
+.orders-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+/* CARD */
+
+.orders-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 14px;
+    padding: 2px;
+    box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* NO ORDERS TEXT */
+
+.no-orders {
+    text-align: center;
+    color: #888;
+    padding: 40px 0;
+}
+
+
+/* TABLE */
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.order-row {
+    border-bottom: 1px solid #eee;
+}
+
+.order-row:hover {
+    background: #fafafa;
+}
+
+
+/* IMAGE */
+
+.order-image {
+    width: 48px;
+    height: 48px;
+}
+
+
+/* ITEMS TEXT - normal */
+
+.order-items {
+    font-size: 16px;
+    font-weight: 400;
+    color: #222;
+}
+
+
+/* ADDRESS TEXT */
+
+.order-address {
+    font-size: 14px;
+    color: #222;
+    margin-top: 4px;
+}
+
+
+/* AMOUNT - bold removed */
+
+.order-amount {
+    font-weight: 400;
+    /* NORMAL FONT */
+    font-size: 15px;
+    color: #222;
+}
+
+
+/* ITEM COUNT */
+
+.order-count {
+    font-size: 14px;
+    font-weight: 400;
+    /* make this normal too */
+    color: #444;
+}
+
+
+/* DROPDOWN */
+
+.order-status-dropdown {
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.order-status-dropdown:focus {
+    outline: none;
+    border-color: #000;
+}
